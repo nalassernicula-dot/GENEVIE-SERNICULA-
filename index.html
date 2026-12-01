@@ -1,0 +1,680 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#704b49">
+
+  <title> GNS_AVENUE | Fashion Shop & Rental</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- LOGIN PAGE -->
+
+  <section id="loginPage" class="login-page">
+
+    <div class="login-card">
+
+      <div class="logo-circle">GNS</div>
+
+      <p class="login-label">WELCOME TO</p>
+
+      <h1> GNS_AVENUE</h1>
+
+      <p class="tagline">
+        Elegance for Every Special Moment
+      </p>
+
+      <h2>Sign In</h2>
+
+      <form id="loginForm">
+
+        <label for="username">Username</label>
+
+        <input
+          id="username"
+          type="text"
+          placeholder="Enter username"
+          required
+        >
+
+        <label for="password">Password</label>
+
+        <input
+          id="password"
+          type="password"
+          placeholder="Enter password"
+          required
+        >
+
+        <button class="primary-btn full-btn" type="submit">
+          LOG IN
+        </button>
+
+        <p id="loginError" class="error-message"></p>
+
+      </form>
+
+      <p class="login-bottom">
+        Fashion Shop & Rental
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- MAIN WEBSITE -->
+
+  <div id="website" class="hidden">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+      <a href="#home" class="brand">
+
+        <span class="brand-logo">GNS</span>
+
+        <span>
+          GNS_AVENUE
+          <small>FASHION SHOP & RENTAL</small>
+        </span>
+
+      </a>
+
+      <button
+        id="menuBtn"
+        class="menu-btn"
+        type="button"
+        aria-label="Open navigation"
+      >
+        ☰
+      </button>
+
+      <nav id="navigation">
+
+        <a href="#home">Home</a>
+        <a href="#owner">Owner</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#cart">Cart</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+
+        <a href="#dashboard" id="dashboardLink" class="hidden">
+          Dashboard
+        </a>
+
+        <button id="logoutBtn" class="logout-btn" type="button">
+          Logout
+        </button>
+
+      </nav>
+
+    </header>
+
+
+    <!-- HOME / HERO SECTION -->
+
+    <section id="home" class="hero">
+
+      <div class="hero-content">
+
+        <p class="gold-text">
+          YOUR SPECIAL OCCASION STARTS HERE
+        </p>
+
+        <h1>
+          Wear Elegance.<br>
+          Make Memories.
+        </h1>
+
+        <p>
+          Welcome to Elegance Avenue! Our boutique offers
+          beautiful outfits for weddings, debuts, proms,
+          parties and other special occasions.
+        </p>
+
+        <p>
+          Our goal is to help every woman and gentleman
+          feel confident, elegant and special.
+        </p>
+
+        <p>
+          Discover beautiful wedding gowns, debut dresses,
+          prom outfits and elegant formal attire for women
+          and men.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#women" class="primary-btn">
+            SHOP COLLECTION
+          </a>
+
+          <a href="#reservation" class="outline-btn">
+            BOOK NOW
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WOMEN'S COLLECTION -->
+
+    <section id="women" class="collection-section">
+
+      <div class="section-title">
+
+        <p class="gold-text">
+          FOR EVERY BEAUTIFUL WOMAN
+        </p>
+
+        <h2>Women's Collection</h2>
+
+        <p>
+          Wedding • Debut • Prom • Formal Dresses
+        </p>
+
+      </div>
+
+      <div id="womenProducts" class="product-grid"></div>
+
+    </section>
+
+
+    <!-- MEN'S COLLECTION -->
+
+    <section id="men" class="collection-section soft-section">
+
+      <div class="section-title">
+
+        <p class="gold-text">
+          FOR EVERY GENTLEMAN
+        </p>
+
+        <h2>Men's Collection</h2>
+
+        <p>
+          Wedding • Groom • Prom • Formal Attire
+        </p>
+
+      </div>
+
+      <div id="menProducts" class="product-grid"></div>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+
+    <section id="cart" class="cart-section">
+
+      <div class="section-title">
+
+        <p class="gold-text">
+          YOUR SELECTED OUTFITS
+        </p>
+
+        <h2>Shopping Cart</h2>
+
+      </div>
+
+      <div id="cartItems"></div>
+
+      <div class="cart-summary">
+
+        <h3>
+          Total: ₱<span id="cartTotal">0</span>
+        </h3>
+
+        <button id="checkoutBtn" class="primary-btn" type="button">
+          PROCEED TO RESERVATION
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- RESERVATION FORM -->
+
+    <section id="reservation" class="reservation-section">
+
+      <div class="section-title">
+
+        <p class="gold-text">
+          RESERVE YOUR FAVORITE OUTFIT
+        </p>
+
+        <h2>Reservation Form</h2>
+
+        <p>
+          Please complete all required information.
+        </p>
+
+      </div>
+
+      <form id="reservationForm" class="form-card">
+
+        <h3>Customer Information</h3>
+
+        <div class="form-grid">
+
+          <label>
+            Full Name *
+
+            <input
+              id="customerName"
+              type="text"
+              placeholder="Enter full name"
+              required
+            >
+          </label>
+
+          <label>
+            Contact Number *
+
+            <input
+              id="customerPhone"
+              type="tel"
+              placeholder="09XXXXXXXXX"
+              required
+            >
+          </label>
+
+          <label>
+            Email Address
+
+            <input
+              id="customerEmail"
+              type="email"
+              placeholder="Enter email"
+            >
+          </label>
+
+          <label>
+            Complete Address
+
+            <input
+              id="customerAddress"
+              type="text"
+              placeholder="Enter address"
+            >
+          </label>
+
+        </div>
+
+
+        <h3>Outfit Information</h3>
+
+        <div class="form-grid">
+
+          <label>
+            Choose Outfit *
+
+            <select id="reservationItem" required>
+
+              <option value="">
+                Select an outfit
+              </option>
+
+            </select>
+          </label>
+
+          <label>
+            Reservation Type *
+
+            <select id="reservationType" required>
+
+              <option value="">
+                Choose BUY or RENT
+              </option>
+
+              <option value="BUY">BUY</option>
+              <option value="RENT">RENT</option>
+
+            </select>
+          </label>
+
+          <label>
+            Quantity *
+
+            <input
+              id="reservationQuantity"
+              type="number"
+              min="1"
+              max="20"
+              value="1"
+              required
+            >
+          </label>
+
+          <label>
+            Size
+
+            <select id="customerSize">
+
+              <option value="">Choose size</option>
+              <option>XS</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+              <option>XXL</option>
+              <option>Custom Size</option>
+
+            </select>
+          </label>
+
+          <label>
+            Event Name *
+
+            <select id="eventName" required>
+
+              <option value="">Choose event</option>
+              <option>Wedding</option>
+              <option>Debut</option>
+              <option>Prom</option>
+              <option>Birthday</option>
+              <option>Graduation</option>
+              <option>Formal Party</option>
+              <option>Other</option>
+
+            </select>
+          </label>
+
+          <label>
+            Event Date *
+
+            <input
+              id="eventDate"
+              type="date"
+              required
+            >
+          </label>
+
+          <label>
+            Pick-up / Rental Date *
+
+            <input
+              id="rentalDate"
+              type="date"
+            >
+          </label>
+
+          <label>
+            Return Date (for RENT)
+
+            <input
+              id="returnDate"
+              type="date"
+            >
+          </label>
+
+        </div>
+
+        <label>
+          Additional Message
+
+          <textarea
+            id="customerNote"
+            placeholder="Special requests, color preference, measurements, etc."
+          ></textarea>
+        </label>
+
+        <div class="reservation-note">
+
+          <b>Reminder:</b>
+
+          Your reservation is initially Pending.
+          Please wait for the owner to confirm availability.
+
+        </div>
+
+        <button type="submit" class="primary-btn full-btn">
+          SUBMIT RESERVATION
+        </button>
+
+      </form>
+
+    </section>
+
+
+    <!-- OWNER DASHBOARD -->
+
+    <section id="dashboard" class="dashboard-section hidden">
+
+      <div class="section-title">
+
+        <p class="gold-text">
+          OWNER CONTROL PANEL
+        </p>
+
+        <h2>Admin Dashboard</h2>
+
+        <p>
+          Manage customer reservations and inquiries.
+        </p>
+
+      </div>
+
+      <!-- STATISTICS -->
+
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <strong id="totalOrders">0</strong>
+          <span>Active Reservations</span>
+        </div>
+
+        <div class="stat-card">
+          <strong id="totalDeleted">0</strong>
+          <span>Deleted Reservations</span>
+        </div>
+
+        <div class="stat-card">
+          <strong id="totalInquiries">0</strong>
+          <span>Customer Inquiries</span>
+        </div>
+
+      </div>
+
+      <!-- RESERVATION RECORDS -->
+
+      <div class="dashboard-content">
+
+        <h3>Active Reservations</h3>
+
+        <div id="activeReservations"></div>
+
+        <h3>Deleted Reservations / Recycle Bin</h3>
+
+        <div id="deletedReservations"></div>
+
+        <h3>Customer Inquiries</h3>
+
+        <div id="inquiryRecords"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- OWNER INFORMATION -->
+
+    <section id="owner" class="owner-section">
+
+      <div class="owner-image">
+
+        <img
+          src="Image.png"
+          alt="ELEGANCE AVENUE Owner"
+          loading="lazy"
+        >
+
+      </div>
+
+      <div class="owner-info">
+
+        <p class="gold-text">
+          MEET THE OWNER
+        </p>
+
+        <h2>GENEVIE SERNICULA</h2>
+
+        <h3>Owner of ELEGANCE AVENUE</h3>
+
+        <p>
+          Welcome to ELEGANCE AVENUE, your fashion
+          destination for beautiful and elegant outfits.
+        </p>
+
+        <p>
+          Our boutique offers fashion collections for
+          weddings, debuts, proms, parties and other
+          special occasions.
+        </p>
+
+        <p>
+          Our mission is to make every customer feel
+          beautiful, confident and special.
+        </p>
+
+        <p>
+          <b>Location:</b> Antique, Philippines
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact" class="contact-section">
+
+      <div class="section-title">
+
+        <p class="gold-text">
+          WE WOULD LOVE TO HEAR FROM YOU
+        </p>
+
+        <h2>Contact the Owner</h2>
+
+        <p>
+          Questions about availability, prices,
+          sizes or reservations?
+        </p>
+
+      </div>
+
+      <div class="contact-details">
+
+        <p>
+          <b>Owner:</b> GENEVIE SERNICULA
+        </p>
+
+        <p>
+          <b>Location:</b> Antique, Philippines
+        </p>
+
+        <p>
+          <b>Phone:</b> 09XX-XXX-XXXX
+        </p>
+
+        <p>
+          <b>Email:</b> geneviesernicula@gmail.com
+        </p>
+
+      </div>
+
+
+      <!-- INQUIRY FORM -->
+
+      <form id="inquiryForm" class="form-card inquiry-form">
+
+        <h3>Send an Inquiry</h3>
+
+        <label>
+          Your Name *
+
+          <input
+            id="inquiryName"
+            type="text"
+            required
+          >
+        </label>
+
+        <label>
+          Your Email *
+
+          <input
+            id="inquiryEmail"
+            type="email"
+            required
+          >
+        </label>
+
+        <label>
+          Subject *
+
+          <input
+            id="inquirySubject"
+            type="text"
+            required
+          >
+        </label>
+
+        <label>
+          Message *
+
+          <textarea
+            id="inquiryMessage"
+            required
+          ></textarea>
+        </label>
+
+        <button type="submit" class="primary-btn full-btn">
+          SEND INQUIRY
+        </button>
+
+      </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+      <h2>ELEGANCE AVENUE</h2>
+
+      <p>Elegance for Every Special Moment</p>
+
+      <p>
+        Wedding • Debut • Prom • Formal Attire
+      </p>
+
+      <p>Antique, Philippines</p>
+
+      <small>
+        © 2026 ELEGANCE AVENUE. All Rights Reserved.
+      </small>
+
+    </footer>
+
+  </div>
+
+</body>
+</html>
