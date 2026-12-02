@@ -1,0 +1,1064 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* ==============================
+   ELEGANCE AVENUE
+   PINK + BROWN LUXURY THEME
+============================== */
+
+:root {
+  --pink: #e8bfc2;
+  --light-pink: #f8e8e8;
+  --rose: #b77c7b;
+  --brown: #704b49;
+  --dark: #302321;
+  --cream: #fffaf5;
+  --champagne: #ead8bc;
+  --gold: #c5a16b;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--dark);
+  background: var(--cream);
+}
+
+h1, h2, h3, .brand {
+  font-family: 'Playfair Display', serif;
+}
+
+.hidden {
+  display: none !important;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ==============================
+   LOGIN PAGE
+============================== */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background:
+    radial-gradient(circle at top left, #fff5f3, transparent 45%),
+    linear-gradient(135deg, #dbaeb0, #fff3ed, #b88b83);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 30px;
+  text-align: center;
+  background: rgba(255,255,255,.95);
+  border: 1px solid #ead3ce;
+  border-radius: 18px;
+  box-shadow: 0 20px 55px #553b3b30;
+}
+
+.logo-circle {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 18px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  color: var(--brown);
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  background: var(--light-pink);
+}
+
+.login-label {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.login-card h1 {
+  color: var(--brown);
+  font-size: 25px;
+  letter-spacing: 2px;
+  margin: 8px 0;
+}
+
+.tagline {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: var(--rose);
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.login-card h2 {
+  color: var(--brown);
+  margin-bottom: 20px;
+}
+
+.login-card label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-size: 13px;
+  color: var(--brown);
+}
+
+.login-card input {
+  margin-bottom: 15px;
+}
+
+.login-bottom {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #987f78;
+}
+
+.error-message {
+  color: #bd3535;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* ==============================
+   INPUTS
+============================== */
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e5d6d1;
+  border-radius: 7px;
+  background: white;
+  color: var(--dark);
+  margin-top: 6px;
+  outline: none;
+  transition: .3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px #d9aaa930;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.primary-btn, .outline-btn {
+  display: inline-block;
+  text-align: center;
+  padding: 14px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.primary-btn {
+  background: var(--brown);
+  color: white;
+  border: 1px solid var(--brown);
+}
+
+.primary-btn:hover {
+  background: var(--rose);
+  border-color: var(--rose);
+  transform: translateY(-2px);
+}
+
+.outline-btn {
+  border: 1px solid white;
+  color: white;
+}
+
+.outline-btn:hover {
+  background: white;
+  color: var(--brown);
+}
+
+.full-btn {
+  width: 100%;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 5%;
+  background: #fffaf5f5;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 3px 15px #0000000d;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--brown);
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: var(--light-pink);
+  font-size: 17px;
+}
+
+.brand small {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+
+.header nav {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.header nav a {
+  color: var(--brown);
+  font-size: 12px;
+  text-decoration: none;
+  transition: .2s;
+}
+
+.header nav a:hover {
+  color: var(--rose);
+}
+
+.logout-btn, .menu-btn {
+  background: var(--brown);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 9px 13px;
+}
+
+.logout-btn:hover {
+  background: var(--rose);
+}
+
+.menu-btn {
+  display: none;
+  font-size: 20px;
+}
+
+
+/* ==============================
+   HOME / HERO SECTION
+   PINK AND BROWN BACKGROUND
+============================== */
+
+.hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  padding: 70px 7%;
+  color: white;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(48, 35, 33, 0.72) 0%,
+      rgba(48, 35, 33, 0.40) 50%,
+      rgba(48, 35, 33, 0.12) 100%
+    ),
+    url("file.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.gold-text {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 1.8;
+}
+
+.hero h1 {
+  font-size: clamp(43px, 6vw, 70px);
+  line-height: 1.12;
+  color: white;
+  margin: 18px 0;
+  text-shadow: 0 3px 15px #00000040;
+}
+
+.hero-content > p:not(.gold-text) {
+  max-width: 600px;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 12px;
+  text-shadow: 0 2px 5px #00000070;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.hero .outline-btn {
+  background: transparent;
+}
+
+
+/* ==============================
+   OWNER INFORMATION
+============================== */
+
+.owner-section {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 55px;
+  align-items: center;
+  padding: 85px 10%;
+  background: linear-gradient(120deg, #fffaf5, #f7e6e5);
+}
+
+.owner-image {
+  position: relative;
+}
+
+.owner-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 5px solid white;
+  box-shadow: 0 10px 30px #704b4920;
+}
+
+.owner-info h2 {
+  font-size: 38px;
+  color: var(--brown);
+  margin: 15px 0;
+}
+
+.owner-info h3 {
+  color: var(--rose);
+  margin-bottom: 15px;
+}
+
+.owner-info p {
+  line-height: 1.9;
+  margin-bottom: 12px;
+  color: #735d56;
+}
+
+/* ==============================
+   COLLECTION
+============================== */
+
+.collection-section {
+  padding: 80px 6%;
+}
+
+.soft-section {
+  background: #f5e5e3;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 39px;
+  color: var(--brown);
+  margin: 12px 0;
+}
+
+.section-title > p:last-child {
+  color: #927d75;
+  line-height: 1.8;
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 22px #50342d13;
+  transition: .3s;
+  border: 1px solid #f0e1dc;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px #50342d20;
+}
+
+.product-image-wrap {
+  position: relative;
+  background: #f2e9e4;
+  overflow: hidden;
+}
+
+.product-card img {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: transform .5s;
+}
+
+.product-card:hover img {
+  transform: scale(1.04);
+}
+
+.category-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 7px 11px;
+  background: #fffaf5ef;
+  color: var(--brown);
+  font-size: 10px;
+  letter-spacing: 1px;
+  border-radius: 3px;
+}
+
+.product-info {
+  padding: 18px;
+}
+
+.product-info h3 {
+  color: var(--brown);
+  font-size: 20px;
+  margin-bottom: 9px;
+}
+
+.product-color {
+  color: #927d75;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.price-box {
+  background: #fcf0ef;
+  padding: 11px;
+  border-radius: 5px;
+  margin-bottom: 14px;
+  line-height: 1.8;
+}
+
+.price-box p {
+  font-size: 13px;
+  color: var(--brown);
+}
+
+.price-box strong {
+  color: var(--rose);
+}
+
+.product-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.product-actions button {
+  padding: 11px 5px;
+  border: 1px solid var(--brown);
+  background: white;
+  color: var(--brown);
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.product-actions button:hover {
+  background: var(--brown);
+  color: white;
+}
+
+.product-actions .add-cart {
+  grid-column: 1 / -1;
+  background: var(--rose);
+  color: white;
+  border-color: var(--rose);
+}
+
+.product-actions .add-cart:hover {
+  background: var(--brown);
+  border-color: var(--brown);
+}
+
+/* ==============================
+   SHOPPING CART
+============================== */
+
+.cart-section,
+.reservation-section,
+.dashboard-section,
+.contact-section {
+  padding: 75px 8%;
+}
+
+.cart-summary {
+  padding: 25px;
+  background: #f5e5e3;
+  border-radius: 8px;
+  text-align: right;
+  margin-top: 20px;
+}
+
+.cart-summary h3 {
+  margin-bottom: 15px;
+  color: var(--brown);
+  font-size: 23px;
+}
+
+.cart-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  background: white;
+  padding: 17px;
+  margin-bottom: 12px;
+  border: 1px solid #eadbd4;
+  border-radius: 7px;
+}
+
+.cart-row h3 {
+  color: var(--brown);
+  margin-bottom: 6px;
+}
+
+.cart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.cart-controls select {
+  width: auto;
+  min-width: 100px;
+}
+
+.cart-controls input {
+  width: 65px;
+}
+
+/* ==============================
+   RESERVATION FORM
+============================== */
+
+.form-card {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px #0000000b;
+  border: 1px solid #f0e1dc;
+}
+
+.form-card h3 {
+  color: var(--brown);
+  margin: 10px 0 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 25px;
+}
+
+.form-grid label,
+.form-card > label {
+  display: block;
+  color: var(--brown);
+  font-size: 13px;
+}
+
+.reservation-note {
+  padding: 15px;
+  background: #fcf3e6;
+  color: #795e46;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 20px 0;
+  border-left: 3px solid var(--gold);
+}
+
+/* ==============================
+   OWNER DASHBOARD
+============================== */
+
+.dashboard-section {
+  background: #f5e5e3;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px 15px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px #704b4910;
+  border-bottom: 3px solid var(--pink);
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 35px;
+  color: var(--rose);
+}
+
+.stat-card span {
+  font-size: 12px;
+  color: var(--brown);
+}
+
+.dashboard-content > h3 {
+  color: var(--brown);
+  margin: 30px 0 15px;
+}
+
+.record {
+  padding: 20px;
+  margin-bottom: 14px;
+  background: white;
+  border: 1px solid #e9d8d1;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.record h3 {
+  color: var(--brown);
+  margin-bottom: 10px;
+}
+
+.record p {
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+.status-select {
+  max-width: 190px;
+}
+
+.small-btn {
+  border: 0;
+  padding: 9px 12px;
+  margin: 5px 4px 0 0;
+  background: var(--brown);
+  color: white;
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.delete-btn {
+  background: #a84e4e;
+}
+
+.restore-btn {
+  background: #527b58;
+}
+
+.empty-message {
+  padding: 20px;
+  background: white;
+  color: #927d75;
+  border-radius: 7px;
+  text-align: center;
+}
+
+/* ==============================
+   CONTACT
+============================== */
+
+.contact-section {
+  background: #fffaf5;
+}
+
+.contact-details {
+  max-width: 600px;
+  margin: 0 auto 25px;
+  padding: 22px;
+  text-align: center;
+  background: #f5e5e3;
+  color: var(--brown);
+  border-radius: 8px;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+
+.inquiry-form {
+  max-width: 650px;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+  padding: 45px 15px;
+  background: linear-gradient(135deg, #704b49, #49302e);
+  color: white;
+  text-align: center;
+  line-height: 2;
+}
+
+footer h2 {
+  letter-spacing: 3px;
+}
+
+footer small {
+  display: block;
+  margin-top: 15px;
+  font-size: 11px;
+  color: #e8d4cb;
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media(max-width: 900px) {
+
+  .menu-btn {
+    display: block;
+  }
+
+  .header nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: var(--cream);
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header nav.open {
+    display: flex;
+  }
+
+  .header nav a {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .owner-section {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 65px 6%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media(max-width: 550px) {
+
+  .header {
+    padding: 12px 4%;
+  }
+
+  .brand {
+    font-size: 13px;
+  }
+
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero {
+    min-height: 600px;
+    padding: 55px 7%;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  .hero-content > p:not(.gold-text) {
+    font-size: 13px;
+  }
+
+  .hero-buttons {
+    gap: 8px;
+  }
+
+  .hero-buttons a {
+    padding: 12px 14px;
+    font-size: 10px;
+  }
+
+  .owner-section {
+    grid-template-columns: 1fr;
+    padding: 55px 7%;
+  }
+
+  .owner-image img {
+    height: 340px;
+  }
+
+  .owner-info h2 {
+    font-size: 31px;
+  }
+
+  .collection-section {
+    padding: 60px 4%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .product-card img {
+    height: 210px;
+  }
+
+  .product-info {
+    padding: 11px;
+  }
+
+  .product-info h3 {
+    font-size: 15px;
+  }
+
+  .product-actions button {
+    font-size: 9px;
+    padding: 9px 2px;
+  }
+
+  .price-box {
+    padding: 7px;
+  }
+
+  .price-box p {
+    font-size: 11px;
+  }
+
+  .section-title h2 {
+    font-size: 30px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card {
+    padding: 18px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-section,
+  .reservation-section,
+  .dashboard-section,
+  .contact-section {
+    padding: 55px 5%;
+  }
+
+  .cart-summary {
+    text-align: center;
+  }
+
+  .login-card {
+    padding: 30px 20px;
+  }
+}
+
+
+/* FIX HERO BACKGROUND ON MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    background-size: cover;
+    background-position: 72% center;
+    min-height: 680px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+}
+
+
+
+/* =================================
+   GNS AVENUE - FINAL LOGIN DESIGN
+================================= */
+
+.login-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px 15px;
+    box-sizing: border-box;
+
+    background-color: #efc4c2;
+    background-image: url("GNS.png");
+
+    /* SHOW THE WHOLE BACKGROUND */
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* SMALLER LOGIN BOX */
+
+.login-card {
+    width: 85%;
+    max-width: 340px;
+
+    padding: 25px 22px;
+    box-sizing: border-box;
+
+    background: rgba(255, 239, 239, 0.90);
+
+    border: 1.5px solid #986044;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(60, 25, 20, 0.20);
+}
+
+/* HIDE EXTRA DETAILS */
+
+.login-card .logo-circle,
+.login-card .login-label,
+.login-card h1,
+.login-card .tagline,
+.login-card h2,
+.login-card .login-bottom {
+    display: none !important;
+}
+
+/* USERNAME AND PASSWORD */
+
+.login-card label {
+    display: block;
+    text-align: left;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    font-size: 14px;
+    border-radius: 9px;
+}
+
+/* SMALL LOGIN BUTTON */
+
+.login-card .primary-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    font-size: 14px;
+    border-radius: 9px;
+}
+
+/* PHONE SCREEN */
+
+@media (max-width: 600px) {
+    .login-card {
+        width: 85%;
+        max-width: 320px;
+        padding: 22px 18px;
+    }
+
+    .login-page {
+        background-size: 100% 100%;
+    }
+}
